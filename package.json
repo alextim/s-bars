@@ -78,7 +78,7 @@
   },
   "devDependencies": {
     "@babel/core": "^8.1.4",
-    "@babel/eslint-parser": "^8.0.7",
+    "@babel/eslint-parser": "^8.1.2",
     "@babel/preset-react": "^8.0.1",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
